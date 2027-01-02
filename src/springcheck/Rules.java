@@ -8,6 +8,7 @@ public class Rules {
                 new HardcodedSecretRule(),
                 new FieldInjectionRule(),
                 new PrivateTransactionalRule(),
+                new PostConstructTransactionalRule(),
                 new PrivateAsyncRule(),
                 new MissingValidRule(),
                 new RequestMappingAnyMethodRule(),
@@ -65,6 +66,6 @@ public class Rules {
                 new CachedThreadPoolRule(),
                 new QueryWithoutModifyingRule(),
                 new PlainHttpUrlRule(),
-                new PostConstructTransactionalRule());
+                new JacksonDefaultTypingRule());
     }
 }
